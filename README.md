@@ -1,3 +1,5 @@
+
+
 # Pusher
 
 * [pusher-websockets-protocol reference](https://pusher.com/docs/channels/library_auth_reference/pusher-websockets-protocol)
@@ -16,6 +18,7 @@ GOOS=darwin GOARCH=amd64 go build -o pusher cmd/main.go
 
 * [golang](https://golang.org/)
 * [redis](https://redis.io/): storage engine and pubsub
+* [settings.yml](./settings.yml): default configuration file
 
 ## Features
 
